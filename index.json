@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "packageName": "com.almuarif17.chronictube",
+      "displayName": "ChronicTube",
+      "tag": "chronictube-v2.2.4",
+      "latestVersionName": "2.2.4",
+      "latestVersionCode": 6,
+      "updateJsonUrl": "https://github.com/Almuarif17/ChronicTube/releases/download/v2.2.4/update.json",
+      "signerCertSha256": "ec5d8ddd03cc1f176c07d79513358b2e43a53508f12eee013cecf4ec3afc190e"
+    }
+  ]
+}
